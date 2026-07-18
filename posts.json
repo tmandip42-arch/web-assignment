@@ -1,0 +1,32 @@
+[
+  {
+    "id": "welcome-week",
+    "title": "What we wish someone had told us at Welcome Week",
+    "date": "2026-02-03",
+    "dateLabel": "3 Feb 2026",
+    "category": "Guides",
+    "excerpt": "Six committee members on the one thing they didn't know their first week at APU.",
+    "content": "From finding SIM cards that actually work off-campus to knowing which canteen stall does the best fried rice at 11pm, our committee pooled every hard-won lesson from their first week so you don't have to learn it the slow way.",
+    "link": "blog-welcome-week.html"
+  },
+  {
+    "id": "founders-feast-recap",
+    "title": "Recap: Founders' Feast 2025 raised RM800 for the food bank",
+    "date": "2026-01-20",
+    "dateLabel": "20 Jan 2026",
+    "category": "Recaps",
+    "excerpt": "Every ringgit from door entry went straight to the campus food bank this year.",
+    "content": "Over 260 members turned up with a dish from home, and door entry alone raised RM800 for the campus food bank. Thank you to everyone who cooked, carried plates, and stayed late to help clean the Great Hall.",
+    "link": ""
+  },
+  {
+    "id": "elections-results",
+    "title": "Trimester 1 committee elections: results",
+    "date": "2026-01-08",
+    "dateLabel": "8 Jan 2026",
+    "category": "Announcements",
+    "excerpt": "Congratulations to our new events and welfare leads — full results and thank-yous inside.",
+    "content": "Congratulations to our newly elected events and welfare leads, chosen from a record field of nine candidates. Thank you to every outgoing committee member for a trimester of showcases, feasts, and buddy pairings well run.",
+    "link": ""
+  }
+]

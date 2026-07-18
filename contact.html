@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Crossroads International Society</title>
+<meta name="description" content="Get in touch with Crossroads International Society, APU.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact — Crossroads International Society">
+<meta property="og:description" content="Get in touch with Crossroads International Society, APU.">
+<meta property="og:image" content="og-cover.jpg">
+<meta property="og:site_name" content="Crossroads International Society">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact — Crossroads International Society">
+<meta name="twitter:description" content="Get in touch with Crossroads International Society, APU.">
+<meta name="twitter:image" content="og-cover.jpg">
+<meta name="theme-color" content="#1B1F3B">
+<link rel="stylesheet" href="style.min.css">
+<script>
+(function(){
+  try{
+    if(localStorage.getItem("crossroads-theme") === "dark"){
+      document.documentElement.setAttribute("data-theme","dark");
+    }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<div class="page-loader" aria-hidden="true"><span class="loader-spinner"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img class="brand-mark" src="logo.svg" alt=""> Crossroads International Society</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span class="hamburger"><span></span><span></span><span></span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="cultures.html">Cultures</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section-tight">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h1>Say hello</h1>
+      <p class="lead">Whether it's a question, an event pitch, or interest in running for committee — this reaches the whole team.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div>
+        <h2>Reach us directly</h2>
+        <p><strong>Email:</strong> <a href="mailto:hello@crossroads-apu.org">hello@crossroads-apu.org</a></p>
+        <p><strong>Student centre desk hours:</strong> Tues &amp; Thurs, 1–3 PM</p>
+        <p><strong>Find us on campus:</strong> Student Societies Room 4, next to the Sports Society office</p>
+        <h2 style="margin-top:36px;">Before you write in</h2>
+        <p>Housing or immigration questions are best directed to APU's international office — see our <a href="resources.html">resources page</a> for guidance on what we can and can't help with.</p>
+      </div>
+      <div>
+        <h2>Send a message</h2>
+        <form data-validate novalidate>
+          <div class="form-field">
+            <label for="c-name">Name</label>
+            <input type="text" id="c-name" name="name" required>
+            <span class="field-error" data-for="name">Please enter your name.</span>
+          </div>
+          <div class="form-field">
+            <label for="c-email">Email</label>
+            <input type="email" id="c-email" name="email" required>
+            <span class="field-error" data-for="email">Please enter a valid email address.</span>
+          </div>
+          <div class="form-field">
+            <label for="c-subject">Subject</label>
+            <select id="c-subject" name="subject" required>
+              <option value="">Select one</option>
+              <option>General question</option>
+              <option>Event pitch</option>
+              <option>Committee interest</option>
+              <option>Media / press</option>
+            </select>
+            <span class="field-error" data-for="subject">Please choose a subject.</span>
+          </div>
+          <div class="form-field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="5" required></textarea>
+            <span class="field-error" data-for="message">Please enter a message.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <div class="form-status" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>Crossroads International Society</h4><p>A student-run home for every culture on campus — APU.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="about.html">About us</a></li><li><a href="team.html">Our team</a></li><li><a href="cultures.html">Cultures</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Get involved</h4><ul><li><a href="membership.html">Membership</a></li><li><a href="events.html">Events</a></li><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Member stories</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="resources.html">New student resources</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Crossroads International Society, APU</span><span>Built by students, for students</span></div>
+  </div>
+</footer>
+<script src="script.min.js"></script>
+</body>
+</html>

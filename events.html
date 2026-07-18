@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — Crossroads International Society</title>
+<meta name="description" content="Upcoming Crossroads International Society events at APU, with RSVP.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Events — Crossroads International Society">
+<meta property="og:description" content="Upcoming Crossroads International Society events at APU, with RSVP.">
+<meta property="og:image" content="og-cover.jpg">
+<meta property="og:site_name" content="Crossroads International Society">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Events — Crossroads International Society">
+<meta name="twitter:description" content="Upcoming Crossroads International Society events at APU, with RSVP.">
+<meta name="twitter:image" content="og-cover.jpg">
+<meta name="theme-color" content="#1B1F3B">
+<link rel="stylesheet" href="style.min.css">
+<script>
+(function(){
+  try{
+    if(localStorage.getItem("crossroads-theme") === "dark"){
+      document.documentElement.setAttribute("data-theme","dark");
+    }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<div class="page-loader" aria-hidden="true"><span class="loader-spinner"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img class="brand-mark" src="logo.svg" alt=""> Crossroads International Society</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span class="hamburger"><span></span><span></span><span></span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="cultures.html">Cultures</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section-tight">
+    <div class="container">
+      <span class="eyebrow">Events</span>
+      <h1>Something's always on the calendar</h1>
+      <p class="lead">RSVP below and we'll save you a seat — and stamp your virtual passport while we're at it.</p>
+    </div>
+  </section>
+
+  <section class="section-tight section-alt center">
+    <div class="container">
+      <span class="eyebrow">Next up in</span>
+      <h2 data-countdown style="font-family:'JetBrains Mono', monospace; font-size:2rem;">--</h2>
+      <p id="countdown-caption">Loading…</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="filter-bar" id="event-time-filters" aria-label="Filter events by time">
+        <span class="filter-label">When:</span>
+        <button class="filter-btn active" data-time-filter="all">All</button>
+        <button class="filter-btn" data-time-filter="upcoming">Upcoming</button>
+        <button class="filter-btn" data-time-filter="past">Past</button>
+      </div>
+      <div class="filter-bar" id="event-filters" aria-label="Filter events by category"></div>
+      <div class="filter-bar">
+        <span class="filter-label">Sort:</span>
+        <select class="sort-select" id="event-sort" aria-label="Sort events">
+          <option value="soonest">Date: soonest first</option>
+          <option value="latest">Date: latest first</option>
+          <option value="az">Title: A–Z</option>
+        </select>
+      </div>
+      <div class="search-field">
+        <input type="text" id="event-search" placeholder="Search events — try “feast” or “language”" aria-label="Search events">
+      </div>
+      <p class="search-empty">No events match that search.</p>
+      <p class="form-status" id="events-status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-2" id="events-list">
+      <p>Loading events…</p>
+    </div>
+  </section>
+
+  <section class="section section-dark center">
+    <div class="container">
+      <h2>Want your culture on next trimester's calendar?</h2>
+      <p class="lead" style="margin:0 auto 20px;">Any member can pitch and run a showcase — we'll help with budget, booking, and promotion.</p>
+      <a class="btn btn-primary" href="contact.html">Pitch an event</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>Crossroads International Society</h4><p>A student-run home for every culture on campus — APU.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="about.html">About us</a></li><li><a href="team.html">Our team</a></li><li><a href="cultures.html">Cultures</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Get involved</h4><ul><li><a href="membership.html">Membership</a></li><li><a href="events.html">Events</a></li><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Member stories</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="resources.html">New student resources</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Crossroads International Society, APU</span><span>Built by students, for students</span></div>
+  </div>
+</footer>
+<script src="script.min.js"></script>
+<script src="events.min.js"></script>
+</body>
+</html>

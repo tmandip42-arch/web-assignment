@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Crossroads International Society</title>
+<meta name="description" content="News and stories from Crossroads International Society, APU.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blog — Crossroads International Society">
+<meta property="og:description" content="News and stories from Crossroads International Society, APU.">
+<meta property="og:image" content="og-cover.jpg">
+<meta property="og:site_name" content="Crossroads International Society">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog — Crossroads International Society">
+<meta name="twitter:description" content="News and stories from Crossroads International Society, APU.">
+<meta name="twitter:image" content="og-cover.jpg">
+<meta name="theme-color" content="#1B1F3B">
+<link rel="stylesheet" href="style.min.css">
+<script>
+(function(){
+  try{
+    if(localStorage.getItem("crossroads-theme") === "dark"){
+      document.documentElement.setAttribute("data-theme","dark");
+    }
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+<div class="page-loader" aria-hidden="true"><span class="loader-spinner"></span></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html"><img class="brand-mark" src="logo.svg" alt=""> Crossroads International Society</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false"><span class="hamburger"><span></span><span></span><span></span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="cultures.html">Cultures</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="membership.html">Membership</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section-tight">
+    <div class="container">
+      <span class="eyebrow">Blog</span>
+      <h1>News, recaps, and the odd opinion piece</h1>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom:0;">
+    <div class="container">
+      <div class="filter-bar" id="post-filters" aria-label="Filter posts by category"></div>
+      <div class="search-field">
+        <input type="text" id="post-search" placeholder="Search posts — try “feast” or “elections”" aria-label="Search posts">
+      </div>
+      <p class="search-empty">No posts match that search.</p>
+      <p class="form-status" id="posts-status" role="status"></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-3" id="posts-list">
+      <p>Loading posts…</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h4>Crossroads International Society</h4><p>A student-run home for every culture on campus — APU.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="about.html">About us</a></li><li><a href="team.html">Our team</a></li><li><a href="cultures.html">Cultures</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Get involved</h4><ul><li><a href="membership.html">Membership</a></li><li><a href="events.html">Events</a></li><li><a href="blog.html">Blog</a></li><li><a href="testimonials.html">Member stories</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="resources.html">New student resources</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Crossroads International Society, APU</span><span>Built by students, for students</span></div>
+  </div>
+</footer>
+<script src="script.min.js"></script>
+<script src="blog.min.js"></script>
+</body>
+</html>

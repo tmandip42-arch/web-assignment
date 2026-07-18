@@ -1,0 +1,57 @@
+[
+  {
+    "id": "lunar-new-year",
+    "title": "Lunar New Year Night Market",
+    "datetime": "2026-02-15T18:00:00",
+    "dateLabel": "15 Feb 2026",
+    "timeLabel": "6:00 PM",
+    "location": "Campus Quad",
+    "category": "Culture",
+    "description": "Lantern-making, a dumpling-folding contest, and a lion dance troupe. Free entry, RM5 for a dumpling-making kit.",
+    "detailLink": "event-lunar-new-year.html"
+  },
+  {
+    "id": "harvest-feast",
+    "title": "Harvest Feast: Onam to Thanksgiving",
+    "datetime": "2026-05-22T17:30:00",
+    "dateLabel": "22 May 2026",
+    "timeLabel": "5:30 PM",
+    "location": "Hall B",
+    "category": "Food",
+    "description": "Six countries, six harvest traditions, one enormous potluck table. Bring a dish, leave with three new recipes.",
+    "detailLink": "event-harvest-feast.html"
+  },
+  {
+    "id": "language-exchange",
+    "title": "Language Exchange: Speed-Friending Edition",
+    "datetime": "2026-08-14T19:00:00",
+    "dateLabel": "14 Aug 2026",
+    "timeLabel": "7:00 PM",
+    "location": "Language Lab",
+    "category": "Language",
+    "description": "Ten languages, ten tables, five-minute rotations. Come with a phrase you want to learn and one you can teach.",
+    "detailLink": ""
+  },
+  {
+    "id": "founders-feast",
+    "title": "Founders' Feast 2026",
+    "datetime": "2026-09-30T12:00:00",
+    "dateLabel": "30 Sep 2026",
+    "timeLabel": "All day",
+    "location": "Great Hall",
+    "category": "Milestone",
+    "description": "Our biggest event of the year. Every member country brings one dish; the committee provides the plates and the playlist.",
+    "detailLink": ""
+  },
+  {
+    "id": "diwali-showcase",
+    "title": "Diwali Showcase & Rangoli Contest",
+    "datetime": "2026-11-08T18:30:00",
+    "dateLabel": "8 Nov 2026",
+    "timeLabel": "6:30 PM",
+    "location": "Campus Quad",
+    "category": "Culture",
+    "description": "String lights, a rangoli competition judged by our culture leads, and a shared sweets table.",
+    "detailLink": ""
+  }
+]
